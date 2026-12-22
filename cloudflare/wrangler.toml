@@ -1,0 +1,17 @@
+name = "staff-api"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "staff_db"
+database_name = "staff-db"
+database_id = "368392ed-69c8-4c52-8652-593dca60d6b0"
+
+[vars]
+CORS_ORIGIN = "*"
+
+# Intentos de inicio de sesión por minuto, por IP y por email
+[[ratelimits]]
+name = "LOGIN_LIMITER"
+namespace_id = "1001"
+simple = { limit = 20, period = 60 }
